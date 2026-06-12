@@ -1,0 +1,3 @@
+evidence_id,file_name,device_type,examiner,status
+DF-001,sample_evidence.txt,Laptop,Analyst A,Reviewed
+DF-002,phone_backup.zip,Mobile Phone,Analyst B,Pending

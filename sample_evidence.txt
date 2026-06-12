@@ -1,0 +1,1 @@
+This is a sample digital evidence text file for hashing demonstration.

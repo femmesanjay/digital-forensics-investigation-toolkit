@@ -1,0 +1,3 @@
+Forensic Notes
+
+This project demonstrates basic file integrity checking using SHA-256 hashing.
